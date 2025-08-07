@@ -1,0 +1,9 @@
+{
+  "urls": [
+    {
+      "url": "https://raw.githubusercontent.com/himanshucoder12/swagger-xss/main/em.json",
+      "name": "XSS PoC"
+    }
+  ],
+  "validatorUrl": null
+}
